@@ -4,9 +4,10 @@
   "kinds": [
     "groove"
   ],
-  "image": "docs/launch/card.png",
+  "image": "docs/hub-card.png",
   "color": "#EDEDDD",
   "play": "https://jazzyrhythmer.github.io/rhythmer/#play",
   "editor": "https://jazzyrhythmer.github.io/rhythmer/editor/",
-  "cheat": "https://jazzyrhythmer.github.io/rhythmer/downloads/Rhythmer-Manual-v0.1.2-dev1.pdf"
+  "cheat": "https://jazzyrhythmer.github.io/rhythmer/downloads/Rhythmer-Manual-v0.1.2-dev1.pdf",
+  "sounds": "licensed: Amen (The Winstons, Amen Brother, 1969, via Amenity) and Think (Lyn Collins, Think (About It)) break loops, not cleared, rights with their owners"
 }

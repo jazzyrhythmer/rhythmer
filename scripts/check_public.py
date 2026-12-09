@@ -24,7 +24,7 @@ if v.get('introVideoSha256'):
 for m in (M['firmware'],M['bundle'],M['archive'],M['recovery'],M['recoveryArchive'],*M['loops']):
  p=R/'www/installer'/m['url'];b=p.read_bytes();assert len(b)==m['bytes'] and hashlib.sha256(b).hexdigest()==m['sha256']
 hub=json.loads((R/'fmhub.json').read_text());assert 20<=len(hub['what'])<=300
-assert not set(hub)-{'what','author','kinds','play','editor','cheat','image','color'}
+assert not set(hub)-{'what','author','kinds','play','editor','cheat','image','color','sounds'}
 assert (R/hub['image']).is_file()
 picture=(R/hub['image']).read_bytes();assert picture[:8]==b'\x89PNG\r\n\x1a\n' and len(picture)<=300*1024
 w,h=struct.unpack('>II',picture[16:24]);assert w==h and 240<=w<=1024
